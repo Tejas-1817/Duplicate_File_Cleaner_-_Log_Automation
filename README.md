@@ -1,0 +1,1 @@
+This repository contains a Python automation project that helps in directory management by detecting and deleting duplicate files using MD5 checksum. It is useful for understanding how file system automation, hashing, and cleanup scripts work in real-world applications.
